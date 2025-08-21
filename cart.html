@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Shop - Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Shop</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="page-title">Your Cart</h2>
+    <table class="cart-table" id="cart-table">
+      <tr>
+        <th>Product</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Total</th>
+        <th>Action</th>
+      </tr>
+    </table>
+    <h3 id="cart-total">Total: ₹0</h3>
+
+    <!-- Checkout Form -->
+    <h2 class="page-title">Checkout</h2>
+    <form id="checkout-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Address:</label>
+      <textarea name="address" required></textarea>
+
+      <!-- Hidden field to send order -->
+      <input type="hidden" name="order" id="order-details">
+
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 My Shop | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
